@@ -121,6 +121,14 @@ module.exports = [
     source: "https://raw.githubusercontent.com/schubergphilis/vp-pubsub/master/vp-pubsub.js"
   },
   {
+    name: "InDom",
+    github: "constcallid/indom",
+    tags: ["dom", "dom-library", "auto-cleanup", "events", "forms", "dom-utils"],
+    description: "Stack-agnostic modern JavaScript DOM library, powerful, easy and automates cleanup.",
+    url: "https://github.com/constcallid/indom",
+    source: "https://raw.githubusercontent.com/constcallid/indom/master/dist/indom.js"
+  },
+  {
     name: "tinyModal",
     github: "juanbrujo/tinyModal",
     tags: ["modal", "javascript", "vanilla", "simple"],
