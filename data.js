@@ -16,6 +16,38 @@ module.exports = [
     source: "https://raw.githubusercontent.com/caracal7/fast-ease/master/src/index.js"
   },
   {
+    name: "jspreadsheet",
+    github: "jspreadsheet/ce",
+    tags: ["library", "javascript", "spreadsheet", "datatable", "grid"],
+    description: "Open source JavaScript spreadsheet and data grid component",
+    url: "https://github.com/jspreadsheet/ce",
+    source: "https://raw.githubusercontent.com/jspreadsheet/ce/master/src/index.js"
+  },
+  {
+    name: "jspreadsheet-ce",
+    github: "jspreadsheet/ce",
+    tags: ["library", "javascript", "spreadsheet", "excel", "table"],
+    description: "Community Edition of Jspreadsheet, a web-based spreadsheet component",
+    url: "https://jspreadsheet.com",
+    source: "https://raw.githubusercontent.com/jspreadsheet/ce/master/src/index.js"
+  },
+  {
+    name: "calendarjs",
+    github: "jspreadsheet/calendar",
+    tags: ["library", "javascript", "calendar", "scheduler", "ui"],
+    description: "Lightweight JavaScript calendar and scheduling component",
+    url: "https://calendarjs.org",
+    source: "https://raw.githubusercontent.com/jspreadsheet/calendar/master/src/index.js"
+  },
+  {
+    name: "lemonadejs",
+    github: "lemonadejs/lemonadejs",
+    tags: ["library", "javascript", "framework", "ui", "components"],
+    description: "Minimal reactive JavaScript framework for building UI components",
+    url: "https://lemonadejs.net",
+    source: "https://raw.githubusercontent.com/lemonadejs/lemonadejs/master/src/lemonade.js"
+  },
+  {
     name: "fullscr",
     github: "Axorax/fullscr.js",
     tags: ["library", "javascript", "web", "fullscreen"],
